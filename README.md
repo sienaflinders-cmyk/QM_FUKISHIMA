@@ -20,7 +20,7 @@ run them in order. 01 only ever needs running once, after that each one just loa
 02, 03 and 04 all only need the flagged file from 01 so they can be run in any order after it
 
 ## where the data lives
-everything is in the shared google drive folder **QM2 Fukushima project** (add a shortcut to your drive first: right click > organise > add shortcut to drive). every notebook mounts drive and uses
+everything is in the shared google drive folder **QM2 Fukushima project** every notebook mounts drive and uses
 
 `SHARED = '/content/drive/MyDrive/QM2 Fukushima project'`
 
@@ -51,7 +51,7 @@ the raw safecast download (32 GB csv) is NOT on drive, its too big. 01 part 1 do
 - 1 km squares in EPSG:6691 (metres)
 
 ## running it
-- google colab, free tier is fine but 01 part 4 might need high RAM
+- google colab
 - big files get read with **duckdb** not pandas (pandas runs out of memory)
 - colab wipes its disk overnight so anything not saved to drive goes
 - packages: pandas, numpy, matplotlib, duckdb, statsmodels, scipy, pyproj, pyarrow (all already in colab)
@@ -60,6 +60,7 @@ the raw safecast download (32 GB csv) is NOT on drive, its too big. 01 part 1 do
 - data + cleaning: sahaana + siena
 - physics + stats: siena
 - maps: sahaana
-- context + sources, website: (fill in)
+- context + sources: not done
+- website: sandali 
 
 AI (claude) was used as a helper for debugging and some code, logged in the QM log google doc
