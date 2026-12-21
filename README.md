@@ -56,11 +56,36 @@ the raw safecast download (32 GB csv) is NOT on drive, its too big. 01 part 1 do
 - colab wipes its disk overnight so anything not saved to drive goes
 - packages: pandas, numpy, matplotlib, duckdb, statsmodels, scipy, pyproj, pyarrow (all already in colab)
 
+<!-- paste this UNDER "## running it" and REPLACE the old "## who did what" section -->
+
+## what we found (short version, numbers in 03)
+- H1 --> yes, dose along roads fell faster than caesium decay alone: ~1%/yr extra (far), ~2%/yr (near) from 2013, and much faster before mid 2016 (6-9%/yr). direction holds in 19/25 robustness runs, size depends on the background we take off
+- biggest + most robust result --> squares that started higher fell faster (all 25 runs)
+- H2 --> at the same start dose, roads within 20 km fell ~10% further below physics than 20-80 km. survives leaving out each block, plume controls and a higher background. BUT the same thing shows up between 20-35 and 35-80 km --> its a gradient towards the plant, not a 20 km step. cleanup timing fits but isn't conclusive
+- safe return --> 3.8 µSv/h: every road square already under. 0.23 µSv/h: the hottest squares get there ~2028-2032 if the post-2016 trend carries on, decades later if its decay only
+
+## what changed after the presentation feedback (15 dec)
+| feedback | what we did | where |
+|---|---|---|
+| distance tangled with the NW plume | 5 plume runs (sector control, sector dropped, wide quarter, real cleanup area) | 03 10e |
+| get cleanup timing / location | MOE cleanup finish dates per town --> event study + town table | 03 10e-0b, 10f, 10g |
+| swap the t-test for obs/predicted over time | year-by-year diff-in-diff vs 2013 at the same start dose | 03 10a, 10b, 10c |
+| safe return needs uncertainty | 1000 coefficient draws + backgrounds 0.03/0.04/0.06 + physics-only scenario, 0.18 road check | 03 10d |
+| timeline + who does what | this section + the QM log | README, QM log |
+extra checks before sign-off --> leave one block out, common support, placebo, background 0.06 (03 10h, C2)
+
 ## who did what
-- data + cleaning: sahaana + siena
-- physics + stats: siena
-- maps: sahaana
-- context + sources: not done
-- website: sandali 
+- data download + cleaning (01) --> sahaana + siena
+- zeros investigation + route 3 quality control (01) --> siena + sahaana
+- physics benchmark (02) --> siena
+- main model, robustness, event study, safe return, sign-off checks (03) --> siena
+- plume + cleanup fixes (03 10e-10g) --> sahaana
+- mapping + all maps (04) --> sahaana
+- literature review + context --> ella
+- website design --> (fill in)
+- sources / other --> (fill in: sandali + 5th member)
+
+AI (claude) was used as a helper for debugging, some code and checking, logged in the QM log google doc. all results come from running the notebooks on the real data
+
 
 AI (claude) was used as a helper for debugging and some code, logged in the QM log google doc
