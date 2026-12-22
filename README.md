@@ -3,12 +3,16 @@ Notebooks created for our Fukushima-Daichi research project
 ## fading faster than physics? fukushima radiation vs caesium decay
 BASC0005 quantitative methods 2, UCL, group project
 
-question --> after fukushima, did radiation on the ground fall faster than caesium decay alone would predict, and was it faster near the plant?
+question --> Since 2011, has radiation along roads around Fukushima fallen faster than radioactive decay alone predicts, and was this extra fall larger closer to the power plant?
 
+## Hypothesises
+- ⁠H0 Decay only → “Radiation fell exactly as caesium decay predicts.” Rejected.
+- ⁠H1 Faster than decay alone (was “Faster than physics”) → Supported.
+- ⁠H2 Bigger closer to the plant → Partly supported: a gradient towards the plant, not a jump at the 20 km line.
 data = safecast citizen radiation readings (CC0), 2011-2026, cut to a box round fukushima prefecture
 
 ## the notebooks
-run them in order. 01 only ever needs running once, after that each one just loads files from drive
+run them in order. 01 only ever needs running once, after that each one just loads files from drive (will need access to QM_FUKISHIMA shared google drive)
 
 | | notebook | what it does | makes |
 |---|---|---|---|
@@ -51,12 +55,11 @@ the raw safecast download (32 GB csv) is NOT on drive, its too big. 01 part 1 do
 - 1 km squares in EPSG:6691 (metres)
 
 ## running it
-- google colab
+- google colab, some have pretty slow cells 
 - big files get read with **duckdb** not pandas (pandas runs out of memory)
-- colab wipes its disk overnight so anything not saved to drive goes
+- colab wipes its disk overnight so anything not saved to drive goes (data/figures in seperate folders within shared drive)
 - packages: pandas, numpy, matplotlib, duckdb, statsmodels, scipy, pyproj, pyarrow (all already in colab)
 
-<!-- paste this UNDER "## running it" and REPLACE the old "## who did what" section -->
 
 ## what we found (short version, numbers in 03)
 - H1 --> yes, dose along roads fell faster than caesium decay alone: ~1%/yr extra (far), ~2%/yr (near) from 2013, and much faster before mid 2016 (6-9%/yr). direction holds in 19/25 robustness runs, size depends on the background we take off
@@ -82,8 +85,9 @@ extra checks before sign-off --> leave one block out, common support, placebo, b
 - plume + cleanup fixes (03 10e-10g) --> sahaana
 - mapping + all maps (04) --> sahaana
 - literature review + context --> ella
-- website design --> (fill in)
-- sources / other --> (fill in: sandali + 5th member)
+- website design --> sandali
+- write up ---> Ella, Sahaana, Siena, Sandali, Maya
+- 
 
 AI (claude) was used as a helper for debugging, some code and checking, logged in the QM log google doc. all results come from running the notebooks on the real data
 
