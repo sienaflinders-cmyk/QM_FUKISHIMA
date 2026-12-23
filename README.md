@@ -1,7 +1,7 @@
 # QM_FUKISHIMA
 Notebooks created for our Fukushima-Daichi research project 
+**The research can be found at:** https://11snarasinghe2.wixsite.com/website
 
-**The research can be found at:** https://11snarasinghe2.wixsite.com/website/context 
 ## fading faster than physics? fukushima radiation vs caesium decay
 BASC0005 quantitative methods 2, UCL, group project
 
@@ -80,16 +80,16 @@ the raw safecast download (32 GB csv) is NOT on drive, its too big. 01 part 1 do
 extra checks before sign-off --> leave one block out, common support, placebo, background 0.06 (03 10h, C2)
 
 ## who did what
-- data download + cleaning (01) --> sahaana + siena
-- zeros investigation + route 3 quality control (01) --> siena + sahaana
-- physics benchmark (02) --> siena
-- main model, robustness, event study, safe return, sign-off checks (03) --> siena
-- plume + cleanup fixes (03 10e-10g) --> sahaana
-- mapping + all maps (04) --> sahaana
-- literature review  --> ella
-- website design --> sandali, Siena 
+- data download + cleaning (01) --> Sahaana + Siena
+- zeros investigation + route 3 quality control (01) --> Siena + Sahaana
+- physics benchmark (02) --> Siena
+- main model, robustness, event study, safe return, sign-off checks (03) --> Siena
+- plume + cleanup fixes (03 10e-10g) --> Sahaana
+- mapping + all maps (04) --> Sahaana
+- literature review  --> Ella, Sandali
+- website design --> Sandali, Siena 
 - write up ---> Sahaana, Siena, Sandali, Maya
-- 
+- research/sources--> Siena, Sandali, Maya, Ella
 
 ## how we used AI
 we used claude (anthropic) throughout, on purpose and carefully
