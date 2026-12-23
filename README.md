@@ -1,7 +1,7 @@
 # QM_FUKISHIMA
 Notebooks created for our Fukushima-Daichi research project 
 
-**The website is currently a working progress found:** https://11snarasinghe2.wixsite.com/website/context 
+**The research can be found at:** https://11snarasinghe2.wixsite.com/website/context 
 ## fading faster than physics? fukushima radiation vs caesium decay
 BASC0005 quantitative methods 2, UCL, group project
 
@@ -86,12 +86,21 @@ extra checks before sign-off --> leave one block out, common support, placebo, b
 - main model, robustness, event study, safe return, sign-off checks (03) --> siena
 - plume + cleanup fixes (03 10e-10g) --> sahaana
 - mapping + all maps (04) --> sahaana
-- literature review + context --> ella
-- website design --> sandali
-- write up ---> Ella, Sahaana, Siena, Sandali, Maya
+- literature review  --> ella
+- website design --> sandali, Siena 
+- write up ---> Sahaana, Siena, Sandali, Maya
 - 
 
-AI (claude) was used as a helper for debugging, some code and checking, logged in the QM log google doc. all results come from running the notebooks on the real data
+## how we used AI
+we used claude (anthropic) throughout, on purpose and carefully
 
+- **what for** --> it wrote a lot of the code (mostly the main model in 03), explained methods + errors, suggested checks, and helped draft text and references
+- **what we did** --> ran everything on the real data, made the final cleaning choices, decided what to test and what we could claim
+- **how we kept it honest** --> tested the main model code on made up data with a known answer first, reported all 25 versions of the model, and used our profs feedback + published studies as outside checks
 
-AI (claude) was used as a helper for debugging and some code, logged in the QM log google doc
+where questioning it changed the project:
+- it said to delete the 1.6 million zeros --> we asked why they were there first --> found broken sensors, so we flag bad readings instead of deleting them
+- it called the near-plant result a "one-off extra drop" --> we asked for an audit + ran a placebo test --> similar gap further out, so 20 km isnt a special line
+- it said nobody had published a decay-only curve --> we asked it to check again --> wrong, mikami et al. (2019) had
+
+AI bias we watched for: it can overstate results, agree with you too easily and get sources wrong. it also cant properly mark its own work
