@@ -7,7 +7,7 @@ BASC0005 quantitative methods 2, UCL, group project
 
 question --> Since 2011, has radiation along roads around Fukushima fallen faster than radioactive decay alone predicts, and was this extra fall larger closer to the power plant?
 
-## Hypothesises
+## Fukushima Daiichi, Hypotheses
 - ⁠H0 Decay only → “Radiation fell exactly as caesium decay predicts.” Rejected.
 - ⁠H1 Faster than decay alone (was “Faster than physics”) → Supported.
 - ⁠H2 Bigger closer to the plant → Partly supported: a gradient towards the plant, not a jump at the 20 km line.
@@ -90,6 +90,8 @@ extra checks before sign-off --> leave one block out, common support, placebo, b
 - website design --> Sandali, Siena 
 - write up ---> Sahaana, Siena, Sandali, Maya
 - research/sources--> Siena, Sandali, Maya, Ella
+
+full log --> we kept a shared log on google drive as we worked (the QM log), the summary is on our website under project journey
 
 ## how we used AI
 we used claude (anthropic) throughout, on purpose and carefully
