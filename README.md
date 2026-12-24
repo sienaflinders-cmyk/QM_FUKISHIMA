@@ -23,6 +23,7 @@ run them in order. 01 only ever needs running once, after that each one just loa
 
 02 and 03 only need the flagged file from 01. run 03 before 04, because 04 also uses the square tags and town borders that 03 makes
 
+
 ## where the data lives
 everything is in the shared google drive folder **QM2 Fukushima project** every notebook mounts drive and uses
 
@@ -60,11 +61,18 @@ the raw safecast download (32 GB csv) is NOT on drive, its too big. 01 part 1 do
 - colab wipes its disk overnight so anything not saved to drive goes (data/figures in seperate folders within shared drive)
 - packages: pandas, numpy, matplotlib, duckdb, statsmodels, scipy, pyproj, pyarrow (all already in colab)
 
+**no drive access?** you can still rerun the main model + robustness runs. open 03 in colab, run cell 1, then run this instead of cells 0, 2, 3 and 4:
+
+```python
+sy = pd.read_parquet('https://raw.githubusercontent.com/sienaflinders-cmyk/QM_FUKISHIMA/main/squares_by_year_car.parquet')
+```
+
+then run cells 5 to 8. the table only holds yearly medians per 1 km square, so no drivers route is shared
+
 
 ## what we found (short version, numbers in 03)
-- H1 --> yes, dose along roads fell faster than caesium decay alone: ~1%/yr extra (far), ~2%/yr (near) from 2013, and much faster before mid 2016 (6-9%/yr). direction holds in 19/25 robustness runs, size depends on the background we take off
-- biggest + most robust result --> squares that started higher fell faster (all 25 runs)
-- H2 --> at the same start dose, roads within 20 km fell ~10% further below physics than 20-80 km. survives leaving out each block, plume controls and a higher background. BUT the same thing shows up between 20-35 and 35-80 km --> its a gradient towards the plant, not a 20 km step. cleanup timing fits but isn't conclusive
+- H1 + H2 --> see hypotheses at the top
+-  biggest + most robust result --> squares that started higher fell faster (all 25 runs)
 - fixed sensors --> as a group they fell slower than decay after 2015 (0.75 of the 2015 level by 2026, decay predicts 0.46). that line mixes different sensors in different years, so we dont test H1 with it, but it doesnt back H1 up either
 - safe return --> 3.8 µSv/h: every road square already under. 0.23 µSv/h: the hottest squares get there ~2028-2032 if the post-2016 trend carries on, decades later if its decay only
 
@@ -74,9 +82,10 @@ the raw safecast download (32 GB csv) is NOT on drive, its too big. 01 part 1 do
 | distance tangled with the NW plume | 5 plume runs (sector control, sector dropped, wide quarter, real cleanup area) | 03 10e |
 | get cleanup timing / location | MOE cleanup finish dates per town --> event study + town table | 03 10e-0b, 10f, 10g |
 | swap the t-test for obs/predicted over time | year-by-year diff-in-diff vs 2013 at the same start dose | 03 10a, 10b, 10c |
-| safe return needs uncertainty | 1000 coefficient draws + backgrounds 0.03/0.04/0.06 + physics-only scenario, 0.18 road check | 03 10d |
-| timeline + who does what | this section + the QM log | README, QM log |
-extra checks before sign-off --> leave one block out, common support, placebo, background 0.06 (03 10h, C2)
+| timeline + who does what | shared log kept as we worked, summary on the website under project journey | "who did what" below || timeline + who does what | this section + the QM log | README, QM log |
+
+
+extra checks before sign-off --> leave one block out, common support, placebo, background 0.06, stricter p values for few blocks (03 10h, C2, 10j)
 
 ## who did what
 - data download + cleaning (01) --> Sahaana + Siena
