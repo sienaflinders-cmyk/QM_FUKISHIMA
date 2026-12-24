@@ -9,10 +9,8 @@ question --> Since 2011, has radiation along roads around Fukushima fallen faste
 
 ## Fukushima Daiichi, Hypotheses
 - ⁠H0 Decay only → “Radiation fell exactly as caesium decay predicts.” Rejected.
-- ⁠H1 Faster than decay alone (was “Faster than physics”) → Supported.
-- ⁠H2 Bigger closer to the plant → Partly supported: a gradient towards the plant, not a jump at the 20 km line.
-data = safecast citizen radiation readings (CC0), 2011-2026, cut to a box round fukushima prefecture
-
+- ⁠H1 --> supported for roads that started at least 0.2 µSv/h above background: ~1%/yr extra (far), ~2%/yr (near) from 2013 on average, most of it before mid 2016. far roads are positive in 23/25 runs and statistically clear in 19 (7 of the 13 that start in 2013). at a background of 0.03 the far result almost disappears
+- ⁠H2 --> partly supported. at the same start dose, roads within 20 km fell ~10% further below decay than 20-80 km on average. only 10 blocks hold near squares, so a stricter test gives p of about 0.06-0.07 (0.25 for the year by year test without 2022) --> suggestive, not proven. we also find a gap between 20-35 and 35-80 km, so its not specific to the 20 km line
 ## the notebooks
 run them in order. 01 only ever needs running once, after that each one just loads files from drive (will need access to QM_FUKISHIMA shared google drive)
 
@@ -67,6 +65,7 @@ the raw safecast download (32 GB csv) is NOT on drive, its too big. 01 part 1 do
 - H1 --> yes, dose along roads fell faster than caesium decay alone: ~1%/yr extra (far), ~2%/yr (near) from 2013, and much faster before mid 2016 (6-9%/yr). direction holds in 19/25 robustness runs, size depends on the background we take off
 - biggest + most robust result --> squares that started higher fell faster (all 25 runs)
 - H2 --> at the same start dose, roads within 20 km fell ~10% further below physics than 20-80 km. survives leaving out each block, plume controls and a higher background. BUT the same thing shows up between 20-35 and 35-80 km --> its a gradient towards the plant, not a 20 km step. cleanup timing fits but isn't conclusive
+- fixed sensors --> as a group they fell slower than decay after 2015 (0.75 of the 2015 level by 2026, decay predicts 0.46). that line mixes different sensors in different years, so we dont test H1 with it, but it doesnt back H1 up either
 - safe return --> 3.8 µSv/h: every road square already under. 0.23 µSv/h: the hottest squares get there ~2028-2032 if the post-2016 trend carries on, decades later if its decay only
 
 ## what changed after the presentation feedback (15 dec)
