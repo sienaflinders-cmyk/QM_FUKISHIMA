@@ -21,7 +21,7 @@ run them in order. 01 only ever needs running once, after that each one just loa
 | 03 | `03_main_model` | plan A --> square fixed effects model of dose / physics over time, near vs far at the same start dose, robustness grid (25 runs), feedback fixes | `data/planA/` tables, `figures/planA/` |
 | 04 | `04_figures` | list of every figure + where its made, then sahaanas mapping notebook (dead periods, square-year table, all the maps) | `figures/maps/` |
 
-02, 03 and 04 all only need the flagged file from 01 so they can be run in any order after it
+02 and 03 only need the flagged file from 01. run 03 before 04, because 04 also uses the square tags and town borders that 03 makes
 
 ## where the data lives
 everything is in the shared google drive folder **QM2 Fukushima project** every notebook mounts drive and uses
