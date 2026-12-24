@@ -2,7 +2,7 @@
 Notebooks created for our Fukushima-Daichi research project 
 **The research can be found at:** https://11snarasinghe2.wixsite.com/website
 
-## fading faster than physics? fukushima radiation vs caesium decay
+## Beyond decay: how Fukushima’s radiation fell, 2011 to 2025
 BASC0005 quantitative methods 2, UCL, group project
 
 question --> Since 2011, has radiation along roads around Fukushima fallen faster than radioactive decay alone predicts, and was this extra fall larger closer to the power plant?
